@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "findmyboard": {
+      "type": "http",
+      "url": "https://mcp.findmyboard.ai/mcp"
+    }
+  }
+}

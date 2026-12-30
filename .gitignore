@@ -1,0 +1,30 @@
+# Machine files
+.DS_Store
+Thumbs.db
+desktop.ini
+__MACOSX/
+
+# Credentials and local state
+.env
+.env.*
+.dev.vars*
+*.pem
+*.key
+*.p12
+*.pfx
+.wrangler/
+artifacts/
+coverage/
+node_modules/
+dist/
+
+# Private MCP implementation does not belong in this public bundle
+/src/
+/ui/
+/supabase/
+/integration/
+/domain-gateway/
+/scripts/
+/test/
+/browser-tests/
+/wrangler.*
