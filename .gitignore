@@ -7,7 +7,6 @@
 !/.claude-plugin/
 /.claude-plugin/*
 !/.claude-plugin/plugin.json
-!/.claude-plugin/icon.png
 !/skills/
 /skills/*
 !/skills/get-started/
