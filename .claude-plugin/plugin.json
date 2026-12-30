@@ -1,7 +1,7 @@
 {
   "name": "findmyboard",
   "displayName": "FindMyBoard",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Research embedded boards and suppliers, compare specifications, and manage FindMyBoard shortlists.",
   "author": {
     "name": "FindMyBoard",
@@ -13,7 +13,6 @@
   "supportUrl": "https://www.findmyboard.ai/support",
   "privacyPolicyUrl": "https://www.findmyboard.ai/privacy-policy",
   "termsOfServiceUrl": "https://www.findmyboard.ai/terms-of-service",
-  "icon": "./.claude-plugin/icon.png",
   "license": "MIT",
   "keywords": [
     "embedded-hardware",
