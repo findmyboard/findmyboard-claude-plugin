@@ -1,7 +1,7 @@
 {
   "name": "findmyboard",
   "displayName": "FindMyBoard",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Research embedded boards and suppliers, compare specifications, and manage FindMyBoard shortlists.",
   "author": {
     "name": "FindMyBoard",
