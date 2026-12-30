@@ -1,6 +1,6 @@
 # FindMyBoard
 
-![FindMyBoard](assets/logo.png)
+![FindMyBoard](.claude-plugin/icon.png)
 
 FindMyBoard helps engineers discover embedded hardware, compare specifications, research board suppliers and chipmakers, and keep project shortlists in their FindMyBoard account. This lightweight plugin connects to the hosted FindMyBoard MCP service and includes an onboarding skill for a first engineering search.
 
