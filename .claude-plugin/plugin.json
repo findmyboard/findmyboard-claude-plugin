@@ -1,0 +1,25 @@
+{
+  "name": "findmyboard",
+  "displayName": "FindMyBoard",
+  "version": "1.0.0",
+  "description": "Research embedded boards and suppliers, compare specifications, and manage FindMyBoard shortlists.",
+  "author": {
+    "name": "FindMyBoard",
+    "email": "marketing@findmyboard.ai",
+    "url": "https://www.findmyboard.ai"
+  },
+  "homepage": "https://www.findmyboard.ai/resources/findmyboard-mcp",
+  "documentationUrl": "https://www.findmyboard.ai/resources/findmyboard-mcp",
+  "supportUrl": "https://www.findmyboard.ai/support",
+  "privacyPolicyUrl": "https://www.findmyboard.ai/privacy-policy",
+  "termsOfServiceUrl": "https://www.findmyboard.ai/terms-of-service",
+  "icon": "./assets/logo.png",
+  "license": "MIT",
+  "keywords": [
+    "embedded-hardware",
+    "boards",
+    "suppliers",
+    "shortlists",
+    "engineering"
+  ]
+}
