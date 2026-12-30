@@ -1,14 +1,2 @@
-# Only the reviewed public plugin files belong in this repository.
-/*
-!/.gitignore
-!/.mcp.json
-!/LICENSE
-!/README.md
-!/.claude-plugin/
-/.claude-plugin/*
-!/.claude-plugin/plugin.json
-!/skills/
-/skills/*
-!/skills/get-started/
-/skills/get-started/*
-!/skills/get-started/SKILL.md
+# Review new files before adding them.
+*
